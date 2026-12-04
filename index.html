@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rivayet İstanbul</title>
+<meta name="description" content="İstanbul'un şehir efsanelerini ve gizemli mekânlarını belgeler, fotoğraflar ve tanıklıklarla izleyen bir dijital belgesel arşivi.">
+
+<!-- Paylaşım kartı (WhatsApp, LinkedIn, X). -->
+<meta property="og:title" content="Rivayet İstanbul">
+<meta property="og:description" content="İstanbul'un şehir efsanelerinin izini süren bir dijital belgesel arşivi.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Rivayet İstanbul">
+<!-- Site yayına girince aşağıdaki iki satırın başındaki ve sonundaki yorum işaretlerini silin,
+     ADRES yerine sitenin tam adresini yazın (örnek: https://kullaniciadi.github.io/rivayet-istanbul/).
+<meta property="og:url" content="ADRES">
+<meta property="og:image" content="ADRESresimler/paylasim.jpg">
+-->
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gece İstanbul silueti üzerinde Rivayet İstanbul yazısı">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="resimler/paylasim.jpg">
+
+<link rel="icon" href="resimler/simge.svg" type="image/svg+xml">
+<meta name="theme-color" content="#121110">
+<script>
+/* Tema: kayıtlı seçim, yoksa görüntüleyicinin ya da sistemin açık/koyu ayarı */
+(function () {
+  var d = document.documentElement, t = null, v = d.getAttribute('data-theme');
+  try { t = localStorage.getItem('rivayet-tema'); } catch (e) {}
+  d.setAttribute('data-tema', t || (v === 'dark' ? 'gece' : v === 'light' ? 'gunduz' : (matchMedia('(prefers-color-scheme: dark)').matches ? 'gece' : 'gunduz')));
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="style.css">
+<script src="icerik.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe atla</a>
+<header class="ust">
+  <div class="ust-ic">
+    <a class="logo" href="#"><b>Rivayet</b> <span class="elmas" aria-hidden="true" title="Üç kez dokunun"><i></i></span> <span>İstanbul</span></a>
+    <div class="surpriz" id="surpriz" role="status" hidden></div>
+    <button class="menu-d" id="menu-d" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav class="nav" id="nav" aria-label="Ana gezinme">
+      <a href="#arsiv" data-r="arsiv">Arşiv</a>
+      <a href="#harita" data-r="harita">Harita</a>
+      <a href="#sesler" data-r="sesler">Sokaktan sesler</a>
+      <a href="#sergi" data-r="sergi">Sergi</a>
+      <a href="#surec" data-r="surec">Araştırma süreci</a>
+      <a href="#ekip" data-r="ekip">Ekip</a>
+      <button class="tema-d" id="tema-d" type="button" aria-pressed="false" aria-label="Gece teması" title="Gece teması"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="ay-i" d="M14.5 13.6A7 7 0 0 1 7.1 3.2a7 7 0 1 0 7.4 10.4Z"/><g class="gunes-i"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v2.6M10 15.9v2.6M1.5 10h2.6M15.9 10h2.6M4 4l1.8 1.8M14.2 14.2 16 16M4 16l1.8-1.8M14.2 5.8 16 4"/></g></svg><span class="tema-y">Gece teması</span></button>
+    </nav>
+    <button class="ust-ara" id="ara-ac" type="button" aria-haspopup="dialog" aria-label="Ara"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"/></svg><span class="ara-y">Ara</span> <kbd>/</kbd></button>
+  </div>
+</header>
+
+<main id="icerik" tabindex="-1">
+  <div class="band"><p>Rivayet İstanbul yükleniyor…</p><noscript><p>Bu site JavaScript ile çalışır. Lütfen tarayıcınızda JavaScript'i açın.</p></noscript></div>
+</main>
+
+<footer class="alt-b">
+  <div class="ic">
+    <div>
+      <a class="logo" href="#"><b>Rivayet</b> <span class="elmas-a" aria-hidden="true"><i></i></span> <span>İstanbul</span></a>
+      <p>İstanbul'un şehir efsanelerini, rivayetlerini ve gizemli mekânlarını belgeleyen bir dijital belgesel prototipi. Proje paranormal olayların gerçekliğini kanıtlamayı değil, bu anlatıların şehrin kolektif hafızasına nasıl yerleştiğini göstermeyi amaçlar.</p>
+      <p id="ekip-yaz"></p>
+    </div>
+    <div>
+      <h2 class="alt-bas">Keşfet</h2>
+      <ul><li><a href="#arsiv">Kronolojik arşiv</a></li><li><a href="#harita">Gizem haritası</a></li><li><a href="#sergi">Fotoğraf sergisi</a></li><li><a href="#sesler">Sokaktan sesler</a></li></ul>
+    </div>
+    <div>
+      <h2 class="alt-bas">Proje</h2>
+      <ul><li><a href="#ekip">Proje ve ekip</a></li><li><a href="#surec">Araştırma süreci</a></li><li><a href="#surec" data-kaydir="ekle">İçerik nasıl eklenir</a></li><li><a href="#surec" data-kaydir="arsivler">Taranacak arşivler</a></li></ul>
+    </div>
+  </div>
+  <div class="son"><span>Bu prototipteki görseller çizim yer tutucusudur; röportajlar henüz yapılmamıştır. Tarihsel bilgiler kaynakçalardaki yayınlardan derlenmiştir.</span><span id="guncel"></span></div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-baslik" hidden></div>
+<div class="ara" id="ara" role="dialog" aria-modal="true" aria-label="Arşivde ara" hidden>
+  <div class="ara-k">
+    <label class="gizli" for="ara-g">Hikâye, mekân, ilçe ya da kaynak ara</label>
+    <input id="ara-g" type="search" placeholder="Hikâye, mekân, ilçe ya da kaynak ara" autocomplete="off">
+    <div class="ara-s" id="ara-s" aria-live="polite"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
